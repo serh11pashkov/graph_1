@@ -1,28 +1,29 @@
 {
-  "name": "lab1-approximation-lagrange-ols",
+  "name": "lab3-ode-cauchy-strategy",
   "version": "1.0.0",
-  "description": "Лабораторна робота №1: Апроксимація функцій методами інтерполяції Лагранжа та МНК (Варіант 20)",
-  "main": "js/app.js",
+  "description": "Лабораторна робота №3: Чисельні методи розв'язання задачі Коші для ОДУ (Варіант 20)",
+  "main": "src/main.tsx",
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build",
-    "preview": "vite preview"
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:watch": "vitest"
   },
   "keywords": [
-    "lagrange-interpolation",
-    "least-squares",
-    "numerical-methods",
-    "canvas-charts"
+    "ode",
+    "euler",
+    "heun",
+    "rk4",
+    "strategy-pattern",
+    "lotka-volterra"
   ],
-  "author": "Student",
+  "author": "Пашков Сергій Андрійович",
   "license": "MIT",
   "dependencies": {
     "clsx": "^2.1.1",
-    "echarts": "^6.1.0",
-    "echarts-for-react": "^3.0.6",
     "lucide-react": "^1.61.0",
-    "ml-matrix": "^6.15.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "tailwind-merge": "^3.7.0"
@@ -35,6 +36,7 @@
     "postcss": "^8.5.31",
     "tailwindcss": "^3.4.19",
     "typescript": "^7.0.2",
-    "vite": "^8.3.5"
+    "vite": "^8.3.5",
+    "vitest": "^4.1.2"
   }
 }
